@@ -1,5 +1,8 @@
 # GitLab Commit Statistics
 
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![python-gitlab](https://img.shields.io/badge/python--gitlab-FC6D26?logo=gitlab&logoColor=white)](https://python-gitlab.readthedocs.io)
+
 GitLab에서 특정 사용자의 커밋 수를 집계하는 Python 스크립트입니다.
 
 ## 설치
